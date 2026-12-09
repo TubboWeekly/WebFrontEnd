@@ -23,6 +23,11 @@ To mess around and hopefully find something out
 
 All Help is appreciated, I have no idea what I am doing.
 
+## Used in this project 
+
+https://codepen.io/silkine/pen/QWBxVX
+A lot of templates from: https://www.w3schools.com/css/default.asp
+
 ## License
 
 Will figure this out later
